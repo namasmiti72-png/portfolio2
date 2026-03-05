@@ -1,0 +1,159 @@
+<hr>
+<p align="center">© 2026 S.N Shopping</p>
+<!DOCTYPE html>
+<html>
+<head>
+<title>S.N Shopping - Home</title>
+</head>
+<body>
+
+<h1 align="center">Welcome to S.N Shopping</h1>
+<hr>
+
+<h2>Your Trusted Online Shopping Store</h2>
+
+<a href="products.html">🛍 View Products</a> |
+<a href="order.html">📝 Place Order</a>
+
+<hr>
+
+<h3>Available Payment Methods</h3>
+<ul>
+<li>Google Pay</li>
+<li>PhonePe</li>
+<li>Paytm</li>
+<li>Cash on Delivery</li>
+</ul>
+
+<hr>
+<p align="center">© 2026 S.N Shopping</p>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<title>S.N Shopping - Products</title>
+
+<script>
+let cart = [];
+
+function addToCart(name, price) {
+    cart.push({name: name, price: price});
+    displayCart();
+}
+
+function displayCart() {
+    let items = "";
+    let total = 0;
+
+    for (let i = 0; i < cart.length; i++) {
+        items += cart[i].name + " - ₹" + cart[i].price + "<br>";
+        total += cart[i].price;
+    }
+
+    document.getElementById("cartItems").innerHTML = items;
+    document.getElementById("total").innerHTML = "Total: ₹" + total;
+}
+
+function clearCart() {
+    cart = [];
+    displayCart();
+}
+</script>
+
+</head>
+<body>
+
+<h1 align="center">S.N Shopping - Products</h1>
+<hr>
+
+<a href="index.html">Home</a> |
+<a href="order.html">Order Page</a>
+
+<hr>
+
+<table border="1" cellpadding="10">
+<tr>
+<th>Product</th>
+<th>Image</th>
+<th>Price</th>
+<th>Action</th>
+</tr><tr><td>Smart Watch</td><td><img src="https://via.placeholder.com/80"></td><td>₹1999</td><td><button onclick="addToCart('Smart Watch',1999)">Add</button></td></tr>
+<tr><td>Wireless Earbuds</td><td><img src="https://via.placeholder.com/80"></td><td>₹1499</td><td><button onclick="addToCart('Wireless Earbuds',1499)">Add</button></td></tr>
+<tr><td>Headphones</td><td><img src="https://via.placeholder.com/80"></td><td>₹999</td><td><button onclick="addToCart('Headphones',999)">Add</button></td></tr>
+<tr><td>Sports Shoes</td><td><img src="https://via.placeholder.com/80"></td><td>₹2499</td><td><button onclick="addToCart('Sports Shoes',2499)">Add</button></td></tr>
+<tr><td>Backpack</td><td><img src="https://via.placeholder.com/80"></td><td>₹799</td><td><button onclick="addToCart('Backpack',799)">Add</button></td></tr>
+<tr><td>T-Shirt</td><td><img src="https://via.placeholder.com/80"></td><td>₹499</td><td><button onclick="addToCart('T-Shirt',499)">Add</button></td></tr>
+<tr><td>Jeans</td><td><img src="https://via.placeholder.com/80"></td><td>₹1299</td><td><button onclick="addToCart('Jeans',1299)">Add</button></td></tr>
+<tr><td>Sunglasses</td><td><img src="https://via.placeholder.com/80"></td><td>₹699</td><td><button onclick="addToCart('Sunglasses',699)">Add</button></td></tr>
+<tr><td>Laptop Bag</td><td><img src="https://via.placeholder.com/80"></td><td>₹1099</td><td><button onclick="addToCart('Laptop Bag',1099)">Add</button></td></tr>
+<tr><td>Mobile Cover</td><td><img src="https://via.placeholder.com/80"></td><td>₹299</td><td><button onclick="addToCart('Mobile Cover',299)">Add</button></td></tr>
+<tr><td>Power Bank</td><td><img src="https://via.placeholder.com/80"></td><td>₹899</td><td><button onclick="addToCart('Power Bank',899)">Add</button></td></tr>
+<tr><td>Bluetooth Speaker</td><td><img src="https://via.placeholder.com/80"></td><td>₹1199</td><td><button onclick="addToCart('Bluetooth Speaker',1199)">Add</button></td></tr>
+<tr><td>Smart Phone</td><td><img src="https://via.placeholder.com/80"></td><td>₹14999</td><td><button onclick="addToCart('Smart Phone',14999)">Add</button></td></tr>
+<tr><td>Tablet</td><td><img src="https://via.placeholder.com/80"></td><td>₹12999</td><td><button onclick="addToCart('Tablet',12999)">Add</button></td></tr>
+<tr><td>Wall Clock</td><td><img src="https://via.placeholder.com/80"></td><td>₹499</td><td><button onclick="addToCart('Wall Clock',499)">Add</button></td></tr>
+<tr><td>Water Bottle</td><td><img src="https://via.placeholder.com/80"></td><td>₹199</td><td><button onclick="addToCart('Water Bottle',199)">Add</button></td></tr>
+<tr><td>Hair Dryer</td><td><img src="https://via.placeholder.com/80"></td><td>₹899</td><td><button onclick="addToCart('Hair Dryer',899)">Add</button></td></tr>
+<tr><td>Electric Kettle</td><td><img src="https://via.placeholder.com/80"></td><td>₹1099</td><td><button onclick="addToCart('Electric Kettle',1099)">Add</button></td></tr>
+<tr><td>Mixer Grinder</td><td><img src="https://via.placeholder.com/80"></td><td>₹2499</td><td><button onclick="addToCart('Mixer Grinder',2499)">Add</button></td></tr>
+<tr><td>Iron</td><td><img src="https://via.placeholder.com/80"></td><td>₹999</td><td><button onclick="addToCart('Iron',999)">Add</button></td></tr>
+<tr><td>Office Chair</td><td><img src="https://via.placeholder.com/80"></td><td>₹3999</td><td><button onclick="addToCart('Office Chair',3999)">Add</button></td></tr>
+<tr><td>Study Table</td><td><img src="https://via.placeholder.com/80"></td><td>₹5999</td><td><button onclick="addToCart('Study Table',5999)">Add</button></td></tr>
+<tr><td>LED Light</td><td><img src="https://via.placeholder.com/80"></td><td>₹299</td><td><button onclick="addToCart('LED Light',299)">Add</button></td></tr>
+<tr><td>Printer</td><td><img src="https://via.placeholder.com/80"></td><td>₹7999</td><td><button onclick="addToCart('Printer',7999)">Add</button></td></tr>
+<tr><td>Keyboard</td><td><img src="https://via.placeholder.com/80"></td><td>₹599</td><td><button onclick="addToCart('Keyboard',599)">Add</button></td></tr>
+<tr><td>Mouse</td><td><img src="https://via.placeholder.com/80"></td><td>₹399</td><td><button onclick="addToCart('Mouse',399)">Add</button></td></tr>
+<tr><td>Gaming Console</td><td><img src="https://via.placeholder.com/80"></td><td>₹24999</td><td><button onclick="addToCart('Gaming Console',24999)">Add</button></td></tr>
+<tr><td>Camera</td><td><img src="https://via.placeholder.com/80"></td><td>₹34999</td><td><button onclick="addToCart('Camera',34999)">Add</button></td></tr>
+<tr><td>Tripod</td><td><img src="https://via.placeholder.com/80"></td><td>₹999</td><td><button onclick="addToCart('Tripod',999)">Add</button></td></tr>
+<tr><td>Smart TV</td><td><img src="https://via.placeholder.com/80"></td><td>₹45999</td><td><button onclick="addToCart('Smart TV',45999)">Add</button></td></tr></table>
+
+<hr>
+
+<h2>🛒 Your Cart</h2>
+<div id="cartItems"></div>
+<h3 id="total">Total: ₹0</h3>
+<button onclick="clearCart()">Clear Cart</button>
+
+<hr>
+<p align="center">© 2026 S.N Shopping</p>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<title>S.N Shopping - Order</title>
+</head>
+<body>
+
+<h1 align="center">Place Your Order</h1>
+<hr>
+
+<a href="index.html">Home</a> |
+<a href="products.html">Products</a>
+
+<hr>
+
+<form>
+
+Full Name:<br>
+<input type="text"><br><br>
+
+Mobile Number:<br>
+<input type="number"><br><br>
+
+Address:<br>
+<textarea rows="4" cols="30"></textarea><br><br>
+
+Select Payment Method:<br>
+<input type="radio" name="payment"> Google Pay<br>
+<input type="radio" name="payment"> PhonePe<br>
+<input type="radio" name="payment"> Paytm<br>
+<input type="radio" name="payment"> Cash on Delivery<br><br>
+
+<input type="submit" value="Confirm Order">
+
+</form>
+</body>
+</html>
